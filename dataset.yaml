@@ -1,0 +1,9 @@
+names:
+- cup
+- phone
+- remote
+- face cap
+nc: 4
+path: F:\Yolo project\data
+train: images/train
+val: images/val
