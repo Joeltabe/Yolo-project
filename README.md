@@ -20,8 +20,6 @@
 
 ---
 
-https://github.com/user-attachments/assets/your-demo-gif
-
 </div>
 
 ## 🔍 What Is This?
