@@ -61,8 +61,8 @@ A **complete end-to-end pipeline** for training a custom YOLO object detection m
 | **Image Size** | 320×320 |
 | **Training Time** | ~29 min (CPU, Core i5) |
 
-<img src="runs/detect/quick_test-2/results.png" alt="Training Results" width="600"/>
-<img src="runs/detect/quick_test-2/confusion_matrix.png" alt="Confusion Matrix" width="400"/>
+<img src="assets/results.png" alt="Training Results" width="600"/>
+<img src="assets/confusion_matrix.png" alt="Confusion Matrix" width="400"/>
 
 ## 🧰 Requirements
 
