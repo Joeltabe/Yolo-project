@@ -77,7 +77,7 @@ A **complete end-to-end pipeline** for training a custom YOLO object detection m
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/yolo-custom-object-detection.git
+git clone https://github.com/Joeltabe/Yolo-project.git
 cd yolo-custom-object-detection
 
 # 2. Set up virtual environment
@@ -216,10 +216,10 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines
 
 ## 🧑‍💻 Author
 
-**Tabe Joel**
+**Joel Tabe**
 
-[![GitHub](https://img.shields.io/badge/GitHub-@username-181717?logo=github)](https://github.com/Joeltabe)
-[![Twitter](https://img.shields.io/badge/Twitter-@handle-1DA1F2?logo=twitter)](https://x.com/MrRobot8891)
+[![GitHub](https://img.shields.io/badge/GitHub-Joeltabe-181717?logo=github)](https://github.com/Joeltabe)
+[![Twitter](https://img.shields.io/badge/Twitter-@MrRobot8891-1DA1F2?logo=twitter)](https://x.com/MrRobot8891)
 
 ## 📄 License
 
@@ -235,5 +235,5 @@ Distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
 
 <div align="center">
 ⭐ **Star this repo** if you found it useful! <br>
-🐛 Found a bug? [Open an issue](https://github.com/your-username/yolo-custom-object-detection/issues)
+🐛 Found a bug? [Open an issue](https://github.com/Joeltabe/Yolo-project.git/issues)
 </div>
