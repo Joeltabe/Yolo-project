@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# YOLO / ML
+*.pt
+*.pth
+runs/
+
+# Data (regeneratable — raw captures + train/val splits + cache)
+data/images/
+data/labels/
+data/*.cache
+
+# OS
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+
+# Obsolete YOLOv5 clone (not needed — using ultralytics YOLO directly)
+yolov5/
+
+# Logs
+*.log
