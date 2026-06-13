@@ -21,9 +21,8 @@ venv/
 *.pth
 runs/
 
-# Data (regeneratable — raw captures + train/val splits + cache)
-data/images/
-data/labels/
+# Data cache (auto-generated)
+*.cache
 data/*.cache
 
 # OS
